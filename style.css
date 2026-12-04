@@ -20,3 +20,5 @@ header:has(>.language:only-child){justify-content:flex-end}.intro-label[hidden]{
 .award-facts{margin:12px 0 14px;font-size:12px}.award-facts>div{display:grid;grid-template-columns:105px 1fr;gap:12px;margin:7px 0}.award-facts dt{font-weight:500;color:#596675}.award-facts dd{margin:0;color:var(--ink)}@media(max-width:760px){.award-facts>div{grid-template-columns:1fr;gap:1px;margin:12px 0}.award-facts dt{font-size:10px;color:var(--muted)}}
 
 .project-image.firesight,.case-cover.firesight{background:#050505}.project-image.firesight img,.case-cover.firesight img{object-fit:contain;object-position:center}
+
+.profile-summary{margin:1.5rem 0 0;display:grid;gap:.85rem}.profile-summary>div{display:grid;grid-template-columns:6rem 1fr;gap:1rem;align-items:baseline}.profile-summary dt{font-weight:600}.profile-summary dd{margin:0;line-height:1.65}@media(max-width:480px){.profile-summary>div{grid-template-columns:4.8rem 1fr;gap:.5rem}}
